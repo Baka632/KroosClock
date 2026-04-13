@@ -5,7 +5,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="KroosClock.csproj" Id="735110f9-375d-451e-bc7a-6fea5373b466">
+  <Project Path="src/KroosClock/KroosClock.csproj" Id="735110f9-375d-451e-bc7a-6fea5373b466">
     <Platform Solution="*|ARM" Project="ARM" />
     <Platform Solution="*|ARM64" Project="ARM64" />
     <Platform Solution="*|x64" Project="x64" />

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<VoiceCommands xmlns="http://schemas.microsoft.com/voicecommands/1.2">
+    <CommandSet xml:lang="zh-hans-cn" Name="KroosClockVoiceCommand">
+        <AppName>小闹钟</AppName>
+        <Example>给克洛丝设置闹钟</Example>
+
+        <Command Name="setClockForKroos">
+            <Example>给克洛丝设置闹钟</Example>
+            <ListenFor RequireAppName="ExplicitlySpecified">{builtin:AppName}{for}{kroos}[的床头][上]{set}[十个]闹钟</ListenFor>
+            <Feedback>好的，芬队长，准备在克洛丝的床头上放闹钟......</Feedback>
+            <Navigate />
+        </Command>
+
+        <PhraseList Label="kroos">
+            <Item>克洛丝</Item>
+            <Item>克洛丝干员</Item>
+            <Item>克克</Item>
+        </PhraseList>
+        <PhraseList Label="for">
+            <Item>为</Item>
+            <Item>给</Item>
+        </PhraseList>
+        <PhraseList Label="set">
+            <Item>设置</Item>
+            <Item>摆</Item>
+            <Item>放</Item>
+            <Item>设</Item>
+        </PhraseList>
+    </CommandSet>
+</VoiceCommands>
